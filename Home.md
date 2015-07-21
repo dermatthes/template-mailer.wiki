@@ -1,6 +1,7 @@
 # Welcome to the template-mailer wiki!
 
 ## Compatibility
+Template-mailer was tested working against the following mail-clients. Please see the [[MailClientTweaks]] page, to find out more about special problems regarding special Mail Clients.
 
 | Mail Client                  | Multipart Mail | Inline Attachments  |
 |------------------------------|:--------------:|:-------------------:|
