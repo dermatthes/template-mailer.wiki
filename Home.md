@@ -7,8 +7,8 @@ Template-mailer was tested working against the following mail-clients. Please se
 |------------------------------|:--------------:|:-------------------:|
 | Thunderbird                  | YES            | YES                 |
 | Googlemail                   | YES            | YES                 |
-| Outlook 2003                 | YES            | YES                 |
+| Outlook 2010                 | YES            | YES                 |
+| Outlook 2013                 | YES            | YES                 |
 | Outlook Express              | YES            | YES                 |
-| Outlook 2008                 | YES            | YES                 |
 | Gmx                          | YES            | YES                 |
 | web.de                       | YES            | YES                 | 
